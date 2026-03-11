@@ -1,0 +1,166 @@
+[0.000000] (-) TimerEvent: {}
+[0.001273] (interfaz) JobQueued: {'identifier': 'interfaz', 'dependencies': OrderedDict()}
+[0.001423] (interfaz) JobStarted: {'identifier': 'interfaz'}
+[0.009607] (interfaz) JobProgress: {'identifier': 'interfaz', 'progress': 'cmake'}
+[0.010437] (interfaz) JobProgress: {'identifier': 'interfaz', 'progress': 'build'}
+[0.010490] (interfaz) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/ros2_ws/src/interfaz/build/interfaz', '--', '-j11', '-l11'], 'cwd': '/workspace/ros2_ws/src/interfaz/build/interfaz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HOSTNAME', 'daniel-VirtualBox'), ('LIBGL_DEBUG', 'verbose'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/daniel-docker'), ('OLDPWD', '/workspace/ros2_ws/src/interfaz/msg'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('COLCON_PREFIX_PATH', '/workspace/ros2_ws/src/install:/workspace/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/workspace/ros2_ws/src/install/interfaz:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/interfaz_servicio_suma:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/workspace/ros2_ws/src/interfaz/build/interfaz'), ('PYTHONPATH', '/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:/workspace/ros2_ws/install/interfaz_servicio_suma/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('TZ', 'Europe/Madrid'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/workspace/ros2_ws/src/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble')]), 'shell': False}
+[0.056155] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_generator_c\x1b[0m\n'}
+[0.064420] (interfaz) StdoutLine: {'line': b'[  3%] Built target interfaz__cpp\n'}
+[0.066535] (interfaz) StdoutLine: {'line': b'[ 12%] Built target interfaz__rosidl_generator_c\n'}
+[0.075880] (interfaz) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_interfaz\n'}
+[0.082255] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.082371] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.083006] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.084049] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.085969] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.086673] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_c\x1b[0m\n'}
+[0.093453] (interfaz) StdoutLine: {'line': b'[ 22%] Built target interfaz__rosidl_typesupport_introspection_cpp\n'}
+[0.099571] (-) TimerEvent: {}
+[0.101945] (interfaz) StdoutLine: {'line': b'[ 32%] Built target interfaz__rosidl_typesupport_fastrtps_cpp\n'}
+[0.102040] (interfaz) StdoutLine: {'line': b'[ 41%] Built target interfaz__rosidl_typesupport_fastrtps_c\n'}
+[0.107654] (interfaz) StdoutLine: {'line': b'[ 51%] Built target interfaz__rosidl_typesupport_cpp\n'}
+[0.115724] (interfaz) StdoutLine: {'line': b'[ 61%] Built target interfaz__rosidl_typesupport_introspection_c\n'}
+[0.123750] (interfaz) StdoutLine: {'line': b'[ 70%] Built target interfaz__rosidl_typesupport_c\n'}
+[0.145993] (interfaz) StdoutLine: {'line': b'[ 70%] Built target interfaz\n'}
+[0.168950] (interfaz) StdoutLine: {'line': b'[ 74%] Built target interfaz__py\n'}
+[0.179513] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_generator_py\x1b[0m\n'}
+[0.190530] (interfaz) StdoutLine: {'line': b'[ 80%] Built target interfaz__rosidl_generator_py\n'}
+[0.199908] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.200011] (-) TimerEvent: {}
+[0.200929] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.202166] (interfaz) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interfaz__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.212412] (interfaz) StdoutLine: {'line': b'[ 93%] Built target interfaz__rosidl_typesupport_introspection_c__pyext\n'}
+[0.212840] (interfaz) StdoutLine: {'line': b'[ 93%] Built target interfaz__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.213261] (interfaz) StdoutLine: {'line': b'[100%] Built target interfaz__rosidl_typesupport_c__pyext\n'}
+[0.268134] (interfaz) StdoutLine: {'line': b'running egg_info\n'}
+[0.268237] (interfaz) StdoutLine: {'line': b'writing interfaz.egg-info/PKG-INFO\n'}
+[0.268267] (interfaz) StdoutLine: {'line': b'writing dependency_links to interfaz.egg-info/dependency_links.txt\n'}
+[0.268294] (interfaz) StdoutLine: {'line': b'writing top-level names to interfaz.egg-info/top_level.txt\n'}
+[0.270241] (interfaz) StdoutLine: {'line': b"reading manifest file 'interfaz.egg-info/SOURCES.txt'\n"}
+[0.270319] (interfaz) StdoutLine: {'line': b"writing manifest file 'interfaz.egg-info/SOURCES.txt'\n"}
+[0.287832] (interfaz) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_interfaz_egg\n'}
+[0.296082] (interfaz) CommandEnded: {'returncode': 0}
+[0.297207] (interfaz) JobProgress: {'identifier': 'interfaz', 'progress': 'install'}
+[0.301504] (-) TimerEvent: {}
+[0.304794] (interfaz) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/ros2_ws/src/interfaz/build/interfaz'], 'cwd': '/workspace/ros2_ws/src/interfaz/build/interfaz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HOSTNAME', 'daniel-VirtualBox'), ('LIBGL_DEBUG', 'verbose'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/daniel-docker'), ('OLDPWD', '/workspace/ros2_ws/src/interfaz/msg'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('COLCON_PREFIX_PATH', '/workspace/ros2_ws/src/install:/workspace/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/workspace/ros2_ws/src/install/interfaz:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/interfaz_servicio_suma:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/workspace/ros2_ws/src/interfaz/build/interfaz'), ('PYTHONPATH', '/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:/workspace/ros2_ws/install/interfaz_servicio_suma/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('TZ', 'Europe/Madrid'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/workspace/ros2_ws/src/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble')]), 'shell': False}
+[0.311232] (interfaz) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.311311] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/rosidl_interfaces/interfaz\n'}
+[0.311339] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.311362] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.311384] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/mi_mensaje.h\n'}
+[0.311407] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.311428] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__functions.c\n'}
+[0.311458] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__functions.h\n'}
+[0.311480] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.h\n'}
+[0.311501] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__struct.h\n'}
+[0.311522] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.311542] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/library_path.sh\n'}
+[0.311566] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/library_path.dsv\n'}
+[0.311585] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_c.so\n'}
+[0.311605] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.311625] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.311645] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.311669] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.311690] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_fastrtps_c.h\n'}
+[0.312044] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_c.so\n'}
+[0.312158] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.312246] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.312318] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.312382] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.312445] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.hpp\n'}
+[0.312508] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__struct.hpp\n'}
+[0.312593] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__builder.hpp\n'}
+[0.312660] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__traits.hpp\n'}
+[0.312779] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/mi_mensaje.hpp\n'}
+[0.312895] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.312926] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.312950] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.312981] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.313007] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/dds_fastrtps\n'}
+[0.313033] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.313057] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.313081] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.313102] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.313125] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.313146] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_introspection_c.h\n'}
+[0.313170] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.c\n'}
+[0.313191] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.313249] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_c.so\n'}
+[0.313284] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_c.so\n'}
+[0.313308] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz\n'}
+[0.313331] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg\n'}
+[0.313356] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail\n'}
+[0.313377] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.313398] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.cpp\n'}
+[0.313419] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_cpp.so\n'}
+[0.313440] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_cpp.so\n'}
+[0.313460] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/pythonpath.sh\n'}
+[0.313484] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/pythonpath.dsv\n'}
+[0.313505] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info\n'}
+[0.313526] (interfaz) StdoutLine: {'line': b'-- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.313876] (interfaz) StdoutLine: {'line': b'-- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.313917] (interfaz) StdoutLine: {'line': b'-- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.313946] (interfaz) StdoutLine: {'line': b'-- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.313969] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz\n'}
+[0.313992] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.314015] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.314036] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.314058] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.314079] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.314100] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/libinterfaz__rosidl_generator_py.so\n'}
+[0.314121] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/__init__.py\n'}
+[0.314142] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg\n'}
+[0.314162] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/_mi_mensaje.py\n'}
+[0.314183] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/_mi_mensaje_s.c\n'}
+[0.314248] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/__init__.py\n'}
+[0.314285] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_c.c\n'}
+[0.335239] (interfaz) StdoutLine: {'line': b"Listing '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz'...\n"}
+[0.335336] (interfaz) StdoutLine: {'line': b"Listing '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg'...\n"}
+[0.338041] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.338452] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.338526] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.338847] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_py.so\n'}
+[0.338905] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/msg/MiMensaje.idl\n'}
+[0.338940] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/msg/MiMensaje.msg\n'}
+[0.338963] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/package_run_dependencies/interfaz\n'}
+[0.338986] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/parent_prefix_path/interfaz\n'}
+[0.339008] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/ament_prefix_path.sh\n'}
+[0.339033] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/ament_prefix_path.dsv\n'}
+[0.339095] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/path.sh\n'}
+[0.339121] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/path.dsv\n'}
+[0.339200] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.bash\n'}
+[0.339239] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.sh\n'}
+[0.339264] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.zsh\n'}
+[0.339285] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.dsv\n'}
+[0.339307] (interfaz) StdoutLine: {'line': b'-- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/package.dsv\n'}
+[0.339331] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/packages/interfaz\n'}
+[0.339353] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cExport.cmake\n'}
+[0.339373] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.339393] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.339413] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.339685] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cppExport.cmake\n'}
+[0.339753] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.339781] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.339806] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.339828] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.339855] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cExport.cmake\n'}
+[0.339877] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.339900] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.339921] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.339943] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cppExport.cmake\n'}
+[0.340141] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.340185] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_pyExport.cmake\n'}
+[0.340210] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.340232] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake-extras.cmake\n'}
+[0.340254] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.340276] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.340297] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.340317] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.340338] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.340359] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.340385] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfazConfig.cmake\n'}
+[0.340409] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfazConfig-version.cmake\n'}
+[0.340429] (interfaz) StdoutLine: {'line': b'-- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/package.xml\n'}
+[0.342468] (interfaz) CommandEnded: {'returncode': 0}
+[0.359869] (interfaz) JobEnded: {'identifier': 'interfaz', 'rc': 0}
+[0.360184] (-) EventReactorShutdown: {}

@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from interfaz/srv/ConversionTemp.srv
+// generated code does not contain a copyright notice
+
+
+module interfaz {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request")
+    struct ConversionTemp_Request {
+      double input_temp;
+
+      @verbatim (language="comment", text=
+        "Cel_to_Far o Far_to_Cel")
+      string conversion_type;
+    };
+    @verbatim (language="comment", text=
+      "Response")
+    struct ConversionTemp_Response {
+      double converted_temp;
+    };
+  };
+};

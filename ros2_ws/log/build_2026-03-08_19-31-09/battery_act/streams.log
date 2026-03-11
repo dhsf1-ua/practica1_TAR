@@ -1,0 +1,22 @@
+[2.343s] Invoking command in '/workspace/ros2_ws/src/battery_act': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/battery_act/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/battery_act build --build-base /workspace/ros2_ws/build/battery_act/build install --record /workspace/ros2_ws/build/battery_act/install.log --single-version-externally-managed install_data
+[2.577s] running egg_info
+[2.577s] writing ../../build/battery_act/battery_act.egg-info/PKG-INFO
+[2.577s] writing dependency_links to ../../build/battery_act/battery_act.egg-info/dependency_links.txt
+[2.577s] writing entry points to ../../build/battery_act/battery_act.egg-info/entry_points.txt
+[2.577s] writing requirements to ../../build/battery_act/battery_act.egg-info/requires.txt
+[2.577s] writing top-level names to ../../build/battery_act/battery_act.egg-info/top_level.txt
+[2.580s] reading manifest file '../../build/battery_act/battery_act.egg-info/SOURCES.txt'
+[2.592s] writing manifest file '../../build/battery_act/battery_act.egg-info/SOURCES.txt'
+[2.592s] running build
+[2.594s] running build_py
+[2.595s] running install
+[2.599s] running install_lib
+[2.599s] running install_data
+[2.599s] running install_egg_info
+[2.599s] removing '/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages/battery_act-0.0.0-py3.10.egg-info' (and everything under it)
+[2.599s] Copying ../../build/battery_act/battery_act.egg-info to /workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages/battery_act-0.0.0-py3.10.egg-info
+[2.603s] running install_scripts
+[2.643s] Installing battery_charger script to /workspace/ros2_ws/install/battery_act/lib/battery_act
+[2.643s] Installing battery_client script to /workspace/ros2_ws/install/battery_act/lib/battery_act
+[2.643s] writing list of installed files to '/workspace/ros2_ws/build/battery_act/install.log'
+[2.694s] Invoked command in '/workspace/ros2_ws/src/battery_act' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/battery_act/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/battery_act build --build-base /workspace/ros2_ws/build/battery_act/build install --record /workspace/ros2_ws/build/battery_act/install.log --single-version-externally-managed install_data

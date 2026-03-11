@@ -1,0 +1,23 @@
+[0.969s] Invoking command in '/workspace/ros2_ws/src/servicio_suma': PYTHONPATH=/workspace/ros2_ws/build/servicio_suma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servicio_suma build --build-base /workspace/ros2_ws/build/servicio_suma/build install --record /workspace/ros2_ws/build/servicio_suma/install.log --single-version-externally-managed install_data
+[1.122s] running egg_info
+[1.122s] writing ../../build/servicio_suma/servicio_suma.egg-info/PKG-INFO
+[1.122s] writing dependency_links to ../../build/servicio_suma/servicio_suma.egg-info/dependency_links.txt
+[1.122s] writing entry points to ../../build/servicio_suma/servicio_suma.egg-info/entry_points.txt
+[1.126s] writing requirements to ../../build/servicio_suma/servicio_suma.egg-info/requires.txt
+[1.127s] writing top-level names to ../../build/servicio_suma/servicio_suma.egg-info/top_level.txt
+[1.130s] reading manifest file '../../build/servicio_suma/servicio_suma.egg-info/SOURCES.txt'
+[1.131s] adding license file 'LICENSE'
+[1.131s] writing manifest file '../../build/servicio_suma/servicio_suma.egg-info/SOURCES.txt'
+[1.131s] running build
+[1.131s] running build_py
+[1.132s] running install
+[1.132s] running install_lib
+[1.132s] running install_data
+[1.132s] running install_egg_info
+[1.135s] removing '/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages/servicio_suma-0.0.0-py3.10.egg-info' (and everything under it)
+[1.137s] Copying ../../build/servicio_suma/servicio_suma.egg-info to /workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages/servicio_suma-0.0.0-py3.10.egg-info
+[1.138s] running install_scripts
+[1.151s] Installing client script to /workspace/ros2_ws/install/servicio_suma/lib/servicio_suma
+[1.151s] Installing server script to /workspace/ros2_ws/install/servicio_suma/lib/servicio_suma
+[1.152s] writing list of installed files to '/workspace/ros2_ws/build/servicio_suma/install.log'
+[1.174s] Invoked command in '/workspace/ros2_ws/src/servicio_suma' returned '0': PYTHONPATH=/workspace/ros2_ws/build/servicio_suma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servicio_suma build --build-base /workspace/ros2_ws/build/servicio_suma/build install --record /workspace/ros2_ws/build/servicio_suma/install.log --single-version-externally-managed install_data

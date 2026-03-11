@@ -1,0 +1,224 @@
+[0.015s] Invoking command in '/workspace/ros2_ws/src/interfaz/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/interfaz/install/interfaz
+[0.026s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.117s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.133s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.135s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.141s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.147s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.158s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.168s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.173s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.359s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.613s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.709s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.725s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.729s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.753s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.753s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.754s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.754s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.768s] -- Found PythonExtra: .so  
+[0.811s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.812s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_generator_c>;$<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_generator_cpp>;$<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_typesupport_introspection_cpp>;/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_generator_c;/workspace/ros2_ws/src/interfaz/build/interfaz/rosidl_generator_py
+[0.812s] -- Configured cppcheck exclude dirs and/or files: 
+[0.813s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.815s] -- Added test 'lint_cmake' to check CMake code style
+[0.816s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.822s] -- Added test 'uncrustify' to check C / C++ code style
+[0.822s] -- Configured uncrustify additional arguments: 
+[0.823s] -- Added test 'xmllint' to check XML markup files
+[0.833s] -- Configuring done
+[0.854s] -- Generating done
+[0.862s] -- Build files have been written to: /workspace/ros2_ws/src/interfaz/build/interfaz
+[0.868s] Invoked command in '/workspace/ros2_ws/src/interfaz/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/interfaz/install/interfaz
+[0.868s] Invoking command in '/workspace/ros2_ws/src/interfaz/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/src/interfaz/build/interfaz -- -j11 -l11
+[0.901s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.910s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.917s] [  6%] Built target ament_cmake_python_copy_interfaz
+[1.072s] [  6%] Built target interfaz__cpp
+[1.075s] [  9%] [32mBuilding C object CMakeFiles/interfaz__rosidl_generator_c.dir/rosidl_generator_c/interfaz/msg/detail/mi_mensaje__functions.c.o[0m
+[1.086s] running egg_info
+[1.086s] creating interfaz.egg-info
+[1.094s] writing interfaz.egg-info/PKG-INFO
+[1.094s] writing dependency_links to interfaz.egg-info/dependency_links.txt
+[1.094s] writing top-level names to interfaz.egg-info/top_level.txt
+[1.094s] writing manifest file 'interfaz.egg-info/SOURCES.txt'
+[1.100s] reading manifest file 'interfaz.egg-info/SOURCES.txt'
+[1.100s] writing manifest file 'interfaz.egg-info/SOURCES.txt'
+[1.100s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.102s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.102s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.119s] [ 19%] Built target ament_cmake_python_build_interfaz_egg
+[1.178s] [ 22%] [32m[1mLinking C shared library libinterfaz__rosidl_generator_c.so[0m
+[1.212s] [ 22%] Built target interfaz__rosidl_generator_c
+[1.222s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.222s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.226s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.236s] [ 35%] [32mBuilding CXX object CMakeFiles/interfaz__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaz/msg/mi_mensaje__type_support.cpp.o[0m
+[1.269s] [ 38%] [32mBuilding CXX object CMakeFiles/interfaz__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaz/msg/detail/dds_fastrtps/mi_mensaje__type_support.cpp.o[0m
+[1.270s] [ 41%] [32mBuilding CXX object CMakeFiles/interfaz__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaz/msg/detail/mi_mensaje__type_support.cpp.o[0m
+[1.400s] [ 45%] [32mBuilding CXX object CMakeFiles/interfaz__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaz/msg/mi_mensaje__type_support.cpp.o[0m
+[1.411s] [ 48%] [32mBuilding C object CMakeFiles/interfaz__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaz/msg/detail/mi_mensaje__type_support.c.o[0m
+[1.427s] [ 51%] [32mBuilding CXX object CMakeFiles/interfaz__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaz/msg/detail/mi_mensaje__type_support_c.cpp.o[0m
+[1.432s] [ 54%] [32m[1mLinking CXX shared library libinterfaz__rosidl_typesupport_c.so[0m
+[1.448s] [ 58%] [32m[1mLinking C shared library libinterfaz__rosidl_typesupport_introspection_c.so[0m
+[1.489s] [ 58%] Built target interfaz__rosidl_typesupport_c
+[1.509s] [ 58%] Built target interfaz__rosidl_typesupport_introspection_c
+[1.558s] [ 61%] [32m[1mLinking CXX shared library libinterfaz__rosidl_typesupport_cpp.so[0m
+[1.595s] [ 61%] Built target interfaz__rosidl_typesupport_cpp
+[1.698s] [ 64%] [32m[1mLinking CXX shared library libinterfaz__rosidl_typesupport_introspection_cpp.so[0m
+[1.741s] [ 67%] [32m[1mLinking CXX shared library libinterfaz__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.742s] [ 67%] Built target interfaz__rosidl_typesupport_introspection_cpp
+[1.748s] [ 70%] [32m[1mLinking CXX shared library libinterfaz__rosidl_typesupport_fastrtps_c.so[0m
+[1.806s] [ 70%] Built target interfaz__rosidl_typesupport_fastrtps_cpp
+[1.812s] [ 70%] Built target interfaz__rosidl_typesupport_fastrtps_c
+[1.835s] [ 70%] Built target interfaz
+[1.855s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.029s] [ 74%] Built target interfaz__py
+[2.048s] [ 77%] [32mBuilding C object CMakeFiles/interfaz__rosidl_generator_py.dir/rosidl_generator_py/interfaz/msg/_mi_mensaje_s.c.o[0m
+[2.190s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/interfaz/libinterfaz__rosidl_generator_py.so[0m
+[2.225s] [ 80%] Built target interfaz__rosidl_generator_py
+[2.248s] [ 83%] [32mBuilding C object CMakeFiles/interfaz__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/interfaz/_interfaz_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.248s] [ 87%] [32mBuilding C object CMakeFiles/interfaz__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/interfaz/_interfaz_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.251s] [ 90%] [32mBuilding C object CMakeFiles/interfaz__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/interfaz/_interfaz_s.ep.rosidl_typesupport_c.c.o[0m
+[2.319s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.319s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.319s] [100%] [32m[1mLinking C shared library rosidl_generator_py/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.352s] [100%] Built target interfaz__rosidl_typesupport_fastrtps_c__pyext
+[2.352s] [100%] Built target interfaz__rosidl_typesupport_c__pyext
+[2.353s] [100%] Built target interfaz__rosidl_typesupport_introspection_c__pyext
+[2.362s] Invoked command in '/workspace/ros2_ws/src/interfaz/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/src/interfaz/build/interfaz -- -j11 -l11
+[2.375s] Invoking command in '/workspace/ros2_ws/src/interfaz/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/src/interfaz/build/interfaz
+[2.382s] -- Install configuration: ""
+[2.383s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/rosidl_interfaces/interfaz
+[2.383s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/mi_mensaje.h
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__functions.c
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__functions.h
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.h
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__struct.h
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_generator_c__visibility_control.h
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/library_path.sh
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/library_path.dsv
+[2.384s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_c.so
+[2.384s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_c.so" to ""
+[2.385s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.385s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.385s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.385s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_fastrtps_c.h
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_c.so
+[2.386s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_c.so" to ""
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.hpp
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__struct.hpp
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__builder.hpp
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__traits.hpp
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/mi_mensaje.hpp
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/dds_fastrtps
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_fastrtps_cpp.hpp
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_cpp.so
+[2.386s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.386s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_introspection_c.h
+[2.386s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.c
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_c.so
+[2.387s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_c.so" to ""
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_c.so
+[2.387s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_c.so" to ""
+[2.387s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz
+[2.387s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg
+[2.387s] -- Up-to-date: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__rosidl_typesupport_introspection_cpp.hpp
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/include/interfaz/interfaz/msg/detail/mi_mensaje__type_support.cpp
+[2.387s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_cpp.so
+[2.388s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_introspection_cpp.so" to ""
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_cpp.so
+[2.388s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_typesupport_cpp.so" to ""
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/pythonpath.sh
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/pythonpath.dsv
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/PKG-INFO
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz-0.0.0-py3.10.egg-info/top_level.txt
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.388s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_introspection_c.c
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/libinterfaz__rosidl_generator_py.so
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/__init__.py
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/_mi_mensaje.py
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/_mi_mensaje_s.c
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/__init__.py
+[2.389s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/_interfaz_s.ep.rosidl_typesupport_c.c
+[2.414s] Listing '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz'...
+[2.414s] Compiling '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/__init__.py'...
+[2.414s] Listing '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg'...
+[2.414s] Compiling '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/__init__.py'...
+[2.414s] Compiling '/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/msg/_mi_mensaje.py'...
+[2.417s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.417s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.417s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.417s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.417s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.417s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/local/lib/python3.10/dist-packages/interfaz/interfaz_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.417s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_py.so
+[2.418s] -- Set runtime path of "/workspace/ros2_ws/src/interfaz/install/interfaz/lib/libinterfaz__rosidl_generator_py.so" to ""
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/msg/MiMensaje.idl
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/msg/MiMensaje.msg
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/package_run_dependencies/interfaz
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/parent_prefix_path/interfaz
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/ament_prefix_path.sh
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/ament_prefix_path.dsv
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/path.sh
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/environment/path.dsv
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.bash
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.sh
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.zsh
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/local_setup.dsv
+[2.418s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/package.dsv
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/ament_index/resource_index/packages/interfaz
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cExport.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cExport-noconfig.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cExport.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_cppExport.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.419s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cExport.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cExport.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cExport-noconfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cppExport.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cppExport.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfaz__rosidl_typesupport_cppExport-noconfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_pyExport.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/export_interfaz__rosidl_generator_pyExport-noconfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_libraries-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/ament_cmake_export_targets-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfazConfig.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/cmake/interfazConfig-version.cmake
+[2.421s] -- Installing: /workspace/ros2_ws/src/interfaz/install/interfaz/share/interfaz/package.xml
+[2.424s] Invoked command in '/workspace/ros2_ws/src/interfaz/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/src/interfaz/build/interfaz

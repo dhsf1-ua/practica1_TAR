@@ -1,0 +1,523 @@
+[0.411s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.411s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=11, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7cf91a4c2a40>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cf91a4c1ba0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cf91a4c1ba0>>, mixin_verb=('build',))
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.936s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspace/ros2_ws'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.960s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extensions ['ignore', 'ignore_ament_install']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extension 'ignore'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extension 'ignore_ament_install'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extensions ['colcon_pkg']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extension 'colcon_pkg'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extensions ['colcon_meta']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extension 'colcon_meta'
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extensions ['ros']
+[0.963s] Level 1:colcon.colcon_core.package_identification:_identify(src/battery_act) by extension 'ros'
+[0.969s] DEBUG:colcon.colcon_core.package_identification:Package 'src/battery_act' with type 'ros.ament_python' and name 'battery_act'
+[0.969s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extensions ['ignore', 'ignore_ament_install']
+[0.969s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extension 'ignore'
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extension 'ignore_ament_install'
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extensions ['colcon_pkg']
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extension 'colcon_pkg'
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extensions ['colcon_meta']
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extension 'colcon_meta'
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extensions ['ros']
+[0.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz) by extension 'ros'
+[0.971s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interfaz' with type 'ros.ament_cmake' and name 'interfaz'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extensions ['ignore', 'ignore_ament_install']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extension 'ignore'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extension 'ignore_ament_install'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extensions ['colcon_pkg']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extension 'colcon_pkg'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extensions ['colcon_meta']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extension 'colcon_meta'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extensions ['ros']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaz_servicio_suma) by extension 'ros'
+[0.973s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interfaz_servicio_suma' with type 'ros.ament_cmake' and name 'interfaz_servicio_suma'
+[0.973s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extensions ['ignore', 'ignore_ament_install']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extension 'ignore'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extension 'ignore_ament_install'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extensions ['colcon_pkg']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extension 'colcon_pkg'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extensions ['colcon_meta']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extension 'colcon_meta'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extensions ['ros']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(src/mi_accion) by extension 'ros'
+[0.975s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mi_accion' with type 'ros.ament_python' and name 'mi_accion'
+[0.975s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extension 'ignore'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extension 'ignore_ament_install'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extensions ['colcon_pkg']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extension 'colcon_pkg'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extensions ['colcon_meta']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extension 'colcon_meta'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extensions ['ros']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(src/p2pkg) by extension 'ros'
+[0.977s] DEBUG:colcon.colcon_core.package_identification:Package 'src/p2pkg' with type 'ros.ament_python' and name 'p2pkg'
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extensions ['ignore', 'ignore_ament_install']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extension 'ignore'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extension 'ignore_ament_install'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extensions ['colcon_pkg']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extension 'colcon_pkg'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extensions ['colcon_meta']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extension 'colcon_meta'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extensions ['ros']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src/primer_paquete) by extension 'ros'
+[0.979s] DEBUG:colcon.colcon_core.package_identification:Package 'src/primer_paquete' with type 'ros.ament_python' and name 'primer_paquete'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extensions ['ignore', 'ignore_ament_install']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extension 'ignore'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extension 'ignore_ament_install'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extensions ['colcon_pkg']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extension 'colcon_pkg'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extensions ['colcon_meta']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extension 'colcon_meta'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extensions ['ros']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/service_temp) by extension 'ros'
+[0.981s] DEBUG:colcon.colcon_core.package_identification:Package 'src/service_temp' with type 'ros.ament_python' and name 'service_temp'
+[0.981s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extensions ['ignore', 'ignore_ament_install']
+[0.981s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extension 'ignore'
+[0.981s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extension 'ignore_ament_install'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extensions ['colcon_pkg']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extension 'colcon_pkg'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extensions ['colcon_meta']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extension 'colcon_meta'
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extensions ['ros']
+[0.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/servicio_suma) by extension 'ros'
+[0.983s] DEBUG:colcon.colcon_core.package_identification:Package 'src/servicio_suma' with type 'ros.ament_python' and name 'servicio_suma'
+[0.983s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.983s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.048s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.048s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.068s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /workspace/ros2_ws/install
+[1.071s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 386 installed packages in /opt/ros/humble
+[1.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.388s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_args' from command line to 'None'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_target' from command line to 'None'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_clean_cache' from command line to 'False'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_clean_first' from command line to 'False'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'cmake_force_configure' from command line to 'False'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'ament_cmake_args' from command line to 'None'
+[1.392s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'catkin_cmake_args' from command line to 'None'
+[1.393s] Level 5:colcon.colcon_core.verb:set package 'interfaz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.393s] DEBUG:colcon.colcon_core.verb:Building package 'interfaz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/interfaz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/interfaz', 'merge_install': False, 'path': '/workspace/ros2_ws/src/interfaz', 'symlink_install': False, 'test_result_base': None}
+[1.401s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_args' from command line to 'None'
+[1.401s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_target' from command line to 'None'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_clean_cache' from command line to 'False'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_clean_first' from command line to 'False'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'cmake_force_configure' from command line to 'False'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'ament_cmake_args' from command line to 'None'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'catkin_cmake_args' from command line to 'None'
+[1.414s] Level 5:colcon.colcon_core.verb:set package 'interfaz_servicio_suma' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.414s] DEBUG:colcon.colcon_core.verb:Building package 'interfaz_servicio_suma' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/interfaz_servicio_suma', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/interfaz_servicio_suma', 'merge_install': False, 'path': '/workspace/ros2_ws/src/interfaz_servicio_suma', 'symlink_install': False, 'test_result_base': None}
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_args' from command line to 'None'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_target' from command line to 'None'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_clean_cache' from command line to 'False'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_clean_first' from command line to 'False'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'cmake_force_configure' from command line to 'False'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'ament_cmake_args' from command line to 'None'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'catkin_cmake_args' from command line to 'None'
+[1.419s] Level 5:colcon.colcon_core.verb:set package 'servicio_suma' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.419s] DEBUG:colcon.colcon_core.verb:Building package 'servicio_suma' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/servicio_suma', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/servicio_suma', 'merge_install': False, 'path': '/workspace/ros2_ws/src/servicio_suma', 'symlink_install': False, 'test_result_base': None}
+[1.432s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_args' from command line to 'None'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_target' from command line to 'None'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_clean_cache' from command line to 'False'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_clean_first' from command line to 'False'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'cmake_force_configure' from command line to 'False'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'ament_cmake_args' from command line to 'None'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'catkin_cmake_args' from command line to 'None'
+[1.435s] Level 5:colcon.colcon_core.verb:set package 'battery_act' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.435s] DEBUG:colcon.colcon_core.verb:Building package 'battery_act' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/battery_act', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/battery_act', 'merge_install': False, 'path': '/workspace/ros2_ws/src/battery_act', 'symlink_install': False, 'test_result_base': None}
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_args' from command line to 'None'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_target' from command line to 'None'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_clean_cache' from command line to 'False'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_clean_first' from command line to 'False'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'cmake_force_configure' from command line to 'False'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'ament_cmake_args' from command line to 'None'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'catkin_cmake_args' from command line to 'None'
+[1.436s] Level 5:colcon.colcon_core.verb:set package 'mi_accion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.436s] DEBUG:colcon.colcon_core.verb:Building package 'mi_accion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/mi_accion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/mi_accion', 'merge_install': False, 'path': '/workspace/ros2_ws/src/mi_accion', 'symlink_install': False, 'test_result_base': None}
+[1.449s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_args' from command line to 'None'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_target' from command line to 'None'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_clean_first' from command line to 'False'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'cmake_force_configure' from command line to 'False'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'ament_cmake_args' from command line to 'None'
+[1.451s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[1.453s] Level 5:colcon.colcon_core.verb:set package 'p2pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.453s] DEBUG:colcon.colcon_core.verb:Building package 'p2pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/p2pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/p2pkg', 'merge_install': False, 'path': '/workspace/ros2_ws/src/p2pkg', 'symlink_install': False, 'test_result_base': None}
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_args' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_target' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_clean_cache' from command line to 'False'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_clean_first' from command line to 'False'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'cmake_force_configure' from command line to 'False'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'ament_cmake_args' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'catkin_cmake_args' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'primer_paquete' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.459s] DEBUG:colcon.colcon_core.verb:Building package 'primer_paquete' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/primer_paquete', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/primer_paquete', 'merge_install': False, 'path': '/workspace/ros2_ws/src/primer_paquete', 'symlink_install': False, 'test_result_base': None}
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_target' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_clean_cache' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_clean_first' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'cmake_force_configure' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'ament_cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'catkin_cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'service_temp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.460s] DEBUG:colcon.colcon_core.verb:Building package 'service_temp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/ros2_ws/build/service_temp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/ros2_ws/install/service_temp', 'merge_install': False, 'path': '/workspace/ros2_ws/src/service_temp', 'symlink_install': False, 'test_result_base': None}
+[1.460s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.510s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.522s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspace/ros2_ws/src/interfaz' with build type 'ament_cmake'
+[1.527s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspace/ros2_ws/src/interfaz'
+[1.894s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.901s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.902s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.039s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspace/ros2_ws/src/interfaz_servicio_suma' with build type 'ament_cmake'
+[2.039s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspace/ros2_ws/src/interfaz_servicio_suma'
+[2.040s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.040s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.162s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/servicio_suma' with build type 'ament_python'
+[2.166s] Level 1:colcon.colcon_core.shell:create_environment_hook('servicio_suma', 'ament_prefix_path')
+[2.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/ament_prefix_path.ps1'
+[2.233s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/ament_prefix_path.dsv'
+[2.262s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/ament_prefix_path.sh'
+[2.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.289s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.475s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/build/interfaz -- -j11 -l11
+[2.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/build/interfaz_servicio_suma': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/build/interfaz_servicio_suma -- -j11 -l11
+[3.962s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/servicio_suma'
+[3.963s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.963s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.742s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/build/interfaz_servicio_suma' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/build/interfaz_servicio_suma -- -j11 -l11
+[10.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/build/interfaz_servicio_suma': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/build/interfaz_servicio_suma
+[11.056s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/build/interfaz -- -j11 -l11
+[11.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/build/interfaz
+[11.940s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaz_servicio_suma)
+[11.963s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/build/interfaz_servicio_suma' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/build/interfaz_servicio_suma
+[12.399s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma' for CMake module files
+[12.416s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma' for CMake config files
+[12.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz_servicio_suma', 'cmake_prefix_path')
+[12.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.ps1'
+[12.453s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.dsv'
+[12.462s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.sh'
+[12.479s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib'
+[12.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz_servicio_suma', 'ld_library_path_lib')
+[12.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.ps1'
+[12.498s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.dsv'
+[12.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.sh'
+[12.535s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/bin'
+[12.547s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib/pkgconfig/interfaz_servicio_suma.pc'
+[12.554s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib/python3.10/site-packages'
+[12.559s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/bin'
+[12.572s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.ps1'
+[12.599s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.dsv'
+[12.630s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.sh'
+[12.673s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.bash'
+[12.700s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.zsh'
+[12.801s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/interfaz_servicio_suma/share/colcon-core/packages/interfaz_servicio_suma)
+[12.855s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaz_servicio_suma)
+[12.858s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma' for CMake module files
+[12.865s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma' for CMake config files
+[12.870s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz_servicio_suma', 'cmake_prefix_path')
+[12.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.ps1'
+[12.902s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.dsv'
+[12.915s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/cmake_prefix_path.sh'
+[12.930s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib'
+[12.930s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz_servicio_suma', 'ld_library_path_lib')
+[12.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.ps1'
+[12.969s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.dsv'
+[12.979s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/hook/ld_library_path_lib.sh'
+[13.002s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/bin'
+[13.010s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib/pkgconfig/interfaz_servicio_suma.pc'
+[13.013s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/lib/python3.10/site-packages'
+[13.021s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz_servicio_suma/bin'
+[13.033s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.ps1'
+[13.059s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.dsv'
+[13.105s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.sh'
+[13.112s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.bash'
+[13.126s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz_servicio_suma/share/interfaz_servicio_suma/package.zsh'
+[13.133s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/interfaz_servicio_suma/share/colcon-core/packages/interfaz_servicio_suma)
+[13.155s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaz)
+[13.155s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz' for CMake module files
+[13.255s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz' for CMake config files
+[13.255s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz', 'cmake_prefix_path')
+[13.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.ps1'
+[13.261s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.dsv'
+[13.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/workspace/ros2_ws/install/service_temp:/workspace/ros2_ws/install/primer_paquete:/workspace/ros2_ws/install/p2pkg:/workspace/ros2_ws/install/mi_accion:/workspace/ros2_ws/install/battery_act:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/build/interfaz
+[13.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.sh'
+[13.303s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib'
+[13.311s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz', 'ld_library_path_lib')
+[13.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.ps1'
+[13.331s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.dsv'
+[13.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.sh'
+[13.365s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/bin'
+[13.369s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib/pkgconfig/interfaz.pc'
+[13.369s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib/python3.10/site-packages'
+[13.372s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/bin'
+[13.386s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.ps1'
+[13.428s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/package.dsv'
+[13.456s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.sh'
+[13.494s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.bash'
+[13.513s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.zsh'
+[13.534s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/interfaz/share/colcon-core/packages/interfaz)
+[13.548s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaz)
+[13.554s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz' for CMake module files
+[13.560s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz' for CMake config files
+[13.562s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz', 'cmake_prefix_path')
+[13.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.ps1'
+[13.572s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.dsv'
+[13.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/cmake_prefix_path.sh'
+[13.629s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib'
+[13.629s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaz', 'ld_library_path_lib')
+[13.632s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.ps1'
+[13.641s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.dsv'
+[13.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/interfaz/share/interfaz/hook/ld_library_path_lib.sh'
+[13.660s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/bin'
+[13.660s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib/pkgconfig/interfaz.pc'
+[13.660s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/lib/python3.10/site-packages'
+[13.661s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/interfaz/bin'
+[13.670s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.ps1'
+[13.676s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/interfaz/share/interfaz/package.dsv'
+[13.686s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.sh'
+[13.699s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.bash'
+[13.710s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/interfaz/share/interfaz/package.zsh'
+[13.736s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/interfaz/share/colcon-core/packages/interfaz)
+[13.773s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/battery_act' with build type 'ament_python'
+[13.773s] Level 1:colcon.colcon_core.shell:create_environment_hook('battery_act', 'ament_prefix_path')
+[13.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/ament_prefix_path.ps1'
+[13.785s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/ament_prefix_path.dsv'
+[13.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/ament_prefix_path.sh'
+[13.817s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.821s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.887s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/mi_accion' with build type 'ament_python'
+[13.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('mi_accion', 'ament_prefix_path')
+[13.895s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/ament_prefix_path.ps1'
+[13.903s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/ament_prefix_path.dsv'
+[13.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/ament_prefix_path.sh'
+[13.968s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.968s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.126s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/p2pkg' with build type 'ament_python'
+[14.140s] Level 1:colcon.colcon_core.shell:create_environment_hook('p2pkg', 'ament_prefix_path')
+[14.141s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/ament_prefix_path.ps1'
+[14.149s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/ament_prefix_path.dsv'
+[14.153s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/ament_prefix_path.sh'
+[14.188s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.188s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.282s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/primer_paquete' with build type 'ament_python'
+[14.286s] Level 1:colcon.colcon_core.shell:create_environment_hook('primer_paquete', 'ament_prefix_path')
+[14.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/ament_prefix_path.ps1'
+[14.308s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/ament_prefix_path.dsv'
+[14.315s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/ament_prefix_path.sh'
+[14.330s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.332s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.483s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/ros2_ws/src/service_temp' with build type 'ament_python'
+[14.486s] Level 1:colcon.colcon_core.shell:create_environment_hook('service_temp', 'ament_prefix_path')
+[14.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/ament_prefix_path.ps1'
+[14.515s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/ament_prefix_path.dsv'
+[14.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/ament_prefix_path.sh'
+[14.535s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.535s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.900s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/battery_act'
+[14.900s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.901s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.102s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/mi_accion'
+[15.102s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.102s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.296s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/p2pkg'
+[15.297s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.297s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.506s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/primer_paquete'
+[15.508s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.508s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.713s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/ros2_ws/src/service_temp'
+[15.714s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.714s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/servicio_suma': PYTHONPATH=/workspace/ros2_ws/build/servicio_suma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servicio_suma build --build-base /workspace/ros2_ws/build/servicio_suma/build install --record /workspace/ros2_ws/build/servicio_suma/install.log --single-version-externally-managed install_data
+[16.065s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma' for CMake module files
+[16.066s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/servicio_suma' returned '0': PYTHONPATH=/workspace/ros2_ws/build/servicio_suma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/servicio_suma build --build-base /workspace/ros2_ws/build/servicio_suma/build install --record /workspace/ros2_ws/build/servicio_suma/install.log --single-version-externally-managed install_data
+[16.067s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma' for CMake config files
+[16.068s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma/lib'
+[16.069s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma/bin'
+[16.069s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma/lib/pkgconfig/servicio_suma.pc'
+[16.069s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma/lib/python3.10/site-packages'
+[16.069s] Level 1:colcon.colcon_core.shell:create_environment_hook('servicio_suma', 'pythonpath')
+[16.069s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/pythonpath.ps1'
+[16.070s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/pythonpath.dsv'
+[16.071s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/hook/pythonpath.sh'
+[16.073s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/servicio_suma/bin'
+[16.073s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servicio_suma)
+[16.073s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/package.ps1'
+[16.074s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/package.dsv'
+[16.076s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/package.sh'
+[16.077s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/package.bash'
+[16.078s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/servicio_suma/share/servicio_suma/package.zsh'
+[16.079s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/servicio_suma/share/colcon-core/packages/servicio_suma)
+[16.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/p2pkg': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/p2pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/p2pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/p2pkg build --build-base /workspace/ros2_ws/build/p2pkg/build install --record /workspace/ros2_ws/build/p2pkg/install.log --single-version-externally-managed install_data
+[16.170s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/battery_act': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/battery_act/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/battery_act build --build-base /workspace/ros2_ws/build/battery_act/build install --record /workspace/ros2_ws/build/battery_act/install.log --single-version-externally-managed install_data
+[16.172s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/mi_accion': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/mi_accion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/mi_accion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mi_accion build --build-base /workspace/ros2_ws/build/mi_accion/build install --record /workspace/ros2_ws/build/mi_accion/install.log --single-version-externally-managed install_data
+[16.172s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/primer_paquete': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/primer_paquete/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/primer_paquete/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/primer_paquete build --build-base /workspace/ros2_ws/build/primer_paquete/build install --record /workspace/ros2_ws/build/primer_paquete/install.log --single-version-externally-managed install_data
+[16.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/ros2_ws/src/service_temp': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/service_temp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/service_temp/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_temp build --build-base /workspace/ros2_ws/build/service_temp/build install --record /workspace/ros2_ws/build/service_temp/install.log --single-version-externally-managed install_data
+[16.519s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act' for CMake module files
+[16.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/battery_act' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/battery_act/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/battery_act build --build-base /workspace/ros2_ws/build/battery_act/build install --record /workspace/ros2_ws/build/battery_act/install.log --single-version-externally-managed install_data
+[16.521s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act' for CMake config files
+[16.521s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act/lib'
+[16.522s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act/bin'
+[16.522s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act/lib/pkgconfig/battery_act.pc'
+[16.522s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act/lib/python3.10/site-packages'
+[16.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('battery_act', 'pythonpath')
+[16.522s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/pythonpath.ps1'
+[16.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/pythonpath.dsv'
+[16.527s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/battery_act/share/battery_act/hook/pythonpath.sh'
+[16.528s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/battery_act/bin'
+[16.528s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(battery_act)
+[16.529s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/battery_act/share/battery_act/package.ps1'
+[16.529s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/battery_act/share/battery_act/package.dsv'
+[16.531s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/battery_act/share/battery_act/package.sh'
+[16.532s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/battery_act/share/battery_act/package.bash'
+[16.532s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/battery_act/share/battery_act/package.zsh'
+[16.533s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/battery_act/share/colcon-core/packages/battery_act)
+[16.540s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion' for CMake module files
+[16.544s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion' for CMake config files
+[16.548s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion/lib'
+[16.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/mi_accion' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/mi_accion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/mi_accion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mi_accion build --build-base /workspace/ros2_ws/build/mi_accion/build install --record /workspace/ros2_ws/build/mi_accion/install.log --single-version-externally-managed install_data
+[16.553s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion/bin'
+[16.553s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion/lib/pkgconfig/mi_accion.pc'
+[16.553s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion/lib/python3.10/site-packages'
+[16.553s] Level 1:colcon.colcon_core.shell:create_environment_hook('mi_accion', 'pythonpath')
+[16.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/pythonpath.ps1'
+[16.555s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/pythonpath.dsv'
+[16.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/mi_accion/share/mi_accion/hook/pythonpath.sh'
+[16.557s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/mi_accion/bin'
+[16.558s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mi_accion)
+[16.558s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/mi_accion/share/mi_accion/package.ps1'
+[16.559s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/mi_accion/share/mi_accion/package.dsv'
+[16.560s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/mi_accion/share/mi_accion/package.sh'
+[16.561s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/mi_accion/share/mi_accion/package.bash'
+[16.562s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/mi_accion/share/mi_accion/package.zsh'
+[16.563s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/mi_accion/share/colcon-core/packages/mi_accion)
+[16.568s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg' for CMake module files
+[16.585s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg' for CMake config files
+[16.587s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/p2pkg' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/p2pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/p2pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/p2pkg build --build-base /workspace/ros2_ws/build/p2pkg/build install --record /workspace/ros2_ws/build/p2pkg/install.log --single-version-externally-managed install_data
+[16.589s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg/lib'
+[16.590s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg/bin'
+[16.590s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg/lib/pkgconfig/p2pkg.pc'
+[16.590s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg/lib/python3.10/site-packages'
+[16.590s] Level 1:colcon.colcon_core.shell:create_environment_hook('p2pkg', 'pythonpath')
+[16.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/pythonpath.ps1'
+[16.591s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/pythonpath.dsv'
+[16.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/p2pkg/share/p2pkg/hook/pythonpath.sh'
+[16.592s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/p2pkg/bin'
+[16.593s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(p2pkg)
+[16.593s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/p2pkg/share/p2pkg/package.ps1'
+[16.593s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/p2pkg/share/p2pkg/package.dsv'
+[16.594s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/p2pkg/share/p2pkg/package.sh'
+[16.597s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/p2pkg/share/p2pkg/package.bash'
+[16.598s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/p2pkg/share/p2pkg/package.zsh'
+[16.599s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/p2pkg/share/colcon-core/packages/p2pkg)
+[16.601s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete' for CMake module files
+[16.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/primer_paquete' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/primer_paquete/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/primer_paquete/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/primer_paquete build --build-base /workspace/ros2_ws/build/primer_paquete/build install --record /workspace/ros2_ws/build/primer_paquete/install.log --single-version-externally-managed install_data
+[16.603s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete' for CMake config files
+[16.605s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete/lib'
+[16.605s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete/bin'
+[16.605s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete/lib/pkgconfig/primer_paquete.pc'
+[16.606s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete/lib/python3.10/site-packages'
+[16.606s] Level 1:colcon.colcon_core.shell:create_environment_hook('primer_paquete', 'pythonpath')
+[16.606s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/pythonpath.ps1'
+[16.607s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/pythonpath.dsv'
+[16.608s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/hook/pythonpath.sh'
+[16.610s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/primer_paquete/bin'
+[16.610s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(primer_paquete)
+[16.610s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/package.ps1'
+[16.612s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/package.dsv'
+[16.612s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/package.sh'
+[16.613s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/package.bash'
+[16.613s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/primer_paquete/share/primer_paquete/package.zsh'
+[16.614s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/primer_paquete/share/colcon-core/packages/primer_paquete)
+[16.617s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp' for CMake module files
+[16.618s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/ros2_ws/src/service_temp' returned '0': CMAKE_PREFIX_PATH=/workspace/ros2_ws/install/interfaz:/workspace/ros2_ws/install/interfaz_servicio_suma LD_LIBRARY_PATH=/workspace/ros2_ws/install/interfaz/lib:/workspace/ros2_ws/install/interfaz_servicio_suma/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/workspace/ros2_ws/build/service_temp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/service_temp/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/service_temp build --build-base /workspace/ros2_ws/build/service_temp/build install --record /workspace/ros2_ws/build/service_temp/install.log --single-version-externally-managed install_data
+[16.618s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp' for CMake config files
+[16.619s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp/lib'
+[16.619s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp/bin'
+[16.620s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp/lib/pkgconfig/service_temp.pc'
+[16.620s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp/lib/python3.10/site-packages'
+[16.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('service_temp', 'pythonpath')
+[16.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/pythonpath.ps1'
+[16.621s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/pythonpath.dsv'
+[16.628s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/ros2_ws/install/service_temp/share/service_temp/hook/pythonpath.sh'
+[16.631s] Level 1:colcon.colcon_core.environment:checking '/workspace/ros2_ws/install/service_temp/bin'
+[16.631s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(service_temp)
+[16.631s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/service_temp/share/service_temp/package.ps1'
+[16.632s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/ros2_ws/install/service_temp/share/service_temp/package.dsv'
+[16.633s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/service_temp/share/service_temp/package.sh'
+[16.633s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/service_temp/share/service_temp/package.bash'
+[16.634s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/ros2_ws/install/service_temp/share/service_temp/package.zsh'
+[16.634s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/ros2_ws/install/service_temp/share/colcon-core/packages/service_temp)
+[16.635s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[16.636s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[16.636s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[16.636s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[16.707s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[16.707s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[16.707s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[16.707s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[16.721s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[16.721s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[16.722s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/ros2_ws/install/local_setup.ps1'
+[16.724s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspace/ros2_ws/install/_local_setup_util_ps1.py'
+[16.726s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/ros2_ws/install/setup.ps1'
+[16.728s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/ros2_ws/install/local_setup.sh'
+[16.729s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspace/ros2_ws/install/_local_setup_util_sh.py'
+[16.730s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/ros2_ws/install/setup.sh'
+[16.732s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/ros2_ws/install/local_setup.bash'
+[16.733s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/ros2_ws/install/setup.bash'
+[16.735s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/ros2_ws/install/local_setup.zsh'
+[16.736s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/ros2_ws/install/setup.zsh'
